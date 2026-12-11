@@ -1,8 +1,8 @@
-# CrewTime — User Guide (non-technical)
+# Attendance & Payroll Reconciler — User Guide (non-technical)
 
 ## What this is
 
-CrewTime takes raw attendance punches (from a biometric device or an Excel export) plus your company's rules, and turns them into payroll numbers you can explain: regular hours, overtime, late minutes, absences — and a clear list of everything that needs a human decision before payday.
+This tool takes raw attendance punches (from a biometric device or an Excel export) plus your company's rules, and turns them into payroll numbers you can explain: regular hours, overtime, late minutes, absences — and a clear list of everything that needs a human decision before payday.
 
 **Who it's for:** payroll staff, HR, and team leads who currently reconcile punches by eye in a spreadsheet.
 
@@ -32,7 +32,7 @@ Change any rule and every number updates instantly. Try grace 60 and watch the e
 1. Download the sample CSV (*Download sample CSV*) to see the exact format, or prepare yours with columns:
    `employee_id, name, date, time_in, time_out` — plus optional `status` (present/leave/absent), `rate`, `shift_start`, `shift_end`.
 2. Dates: `YYYY-MM-DD` or `MM/DD/YYYY`. Times: 24-hour (`08:30`) or 12-hour (`8:30 AM`).
-3. Click **Upload attendance CSV**. CrewTime reports how many rows loaded and how many were unreadable.
+3. Click **Upload attendance CSV**. It reports how many rows loaded and how many were unreadable.
 4. Export the **summary CSV** and **exceptions CSV** for payroll, or **Print report** for a paper copy.
 
 ## Good to know
@@ -44,7 +44,7 @@ Change any rule and every number updates instantly. Try grace 60 and watch the e
 
 ## FAQ
 
-**An employee says they worked overtime but CrewTime shows none.**
+**An employee says they worked overtime but this tool shows none.**
 Overtime only counts beyond the regular cap *after* the unpaid lunch deduction (e.g. 08:00–18:00 = 10h − 1h lunch − 8h cap = 1h OT). Check the day-by-day detail for that date.
 
 **Why did changing grace change someone's pay?**

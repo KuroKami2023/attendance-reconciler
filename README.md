@@ -1,4 +1,4 @@
-# CrewTime — Attendance & Payroll Reconciler
+# Attendance & Payroll Reconciler
 
 Checks every punch against schedules and leave rules, flags the exceptions payroll actually argues about (missing punches, late arrivals, undertime, rest-day work), and exports a payroll-ready summary with day-by-day detail.
 

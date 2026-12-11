@@ -1,4 +1,4 @@
-# CrewTime (Attendance & Payroll Reconciler) — Technical Documentation
+# Attendance & Payroll Reconciler — Technical Documentation
 
 ## Purpose
 
