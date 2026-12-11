@@ -2,7 +2,7 @@
 
 Checks every punch against schedules and leave rules, flags the exceptions payroll actually argues about (missing punches, late arrivals, undertime, rest-day work), and exports a payroll-ready summary with day-by-day detail.
 
-- **Landing page:** [`landing.html`](landing.html)
+- **Landing page:** [`dist/index.html`](dist/index.html)
 - **App:** [`index.html`](index.html)
 - **Non-technical user guide:** [`docs/USER-GUIDE.md`](docs/USER-GUIDE.md)
 - **Technical documentation:** [`docs/TECHNICAL.md`](docs/TECHNICAL.md)
